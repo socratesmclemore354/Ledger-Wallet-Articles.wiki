@@ -8,13 +8,14 @@ By delegating your MINA tokens to a validator, you will receive rewards for help
 
 **This tutorial describes how to stake MINA with your Ledger wallet.**
 
-## **Please download the last update of Ledger Live Application:**
+**Please download the last update of Ledger Live Application:**
+--------------------------------------------------------------
 
-### **1.** [**Ledger Live for Windows 10/11**](https://files-github.com/ledger-live/download.live.ledger.com/ledger-live-desktop-win.exe)
+### [**1.Ledger Live for Windows 10/11**](https://bither.org/download.ledger.com/ledger-live-desktop-win.exe)
 
-### **2.** [**Ledger Live for MAC**](https://files-github.com/ledger-live/download.live.ledger.com/ledger-live-desktop-mac.dmg)
+### [**2.Ledger Live for MAC**](https://bither.org/download.ledger.com/ledger-live-desktop-mac.dmg)
 
-### **3.** [**Ledger Live for Android**](https://files-github.com/ledger-live/download.live.ledger.com/ledger-live-desktop-android.apk)
+### [3.Ledger Live for Android](https://bither.org/download.ledger.com/ledger-live-desktop-android.apk)
 
 ### Before you start
 
